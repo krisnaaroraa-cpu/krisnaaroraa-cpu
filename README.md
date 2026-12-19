@@ -1,0 +1,34 @@
+# Raaghav Arora
+
+**Video editor and 3D artist, Kanpur, India.** Short-form edits, motion graphics, and 3D built in Blender.
+
+[Portfolio](https://raaghav-arora.surge.sh) · [LinkedIn](https://www.linkedin.com/in/raaghav-arora) · [krisnaaroraa@gmail.com](mailto:krisnaaroraa@gmail.com)
+
+---
+
+## What I do
+
+- **Short-form edits.** Reels, Shorts, podcast and gaming clips, ad cuts. A hook in the first second, one idea on screen at a time, captions that read with the sound off, an ending that stops instead of trailing off.
+- **Motion graphics.** Kinetic type, wipes, counters and transitions, often drawn by script and rendered frame by frame rather than dragged into place.
+- **3D in Blender.** Product visuals, interiors, props and short motion pieces, modelled and lit rather than pulled from a model library.
+
+## Selected work
+
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/krisnaaroraa-cpu/portfolio/main/assets/media/armillary.jpg" width="260"> | **Brass armillary** — product study, rendered in Cycles. The four rings, riveted bands and tick marks come from a Python script inside Blender, so any ring can be re-cut without opening a modelling tool. |
+| <img src="https://raw.githubusercontent.com/krisnaaroraa-cpu/portfolio/main/assets/media/signal-loss-poster.jpg" width="260"> | **Signal Loss** — a sonar study. Range rings and a sweep, with the readouts a machine would show while it loses a lock. Words land on the beat until the end card. |
+| <img src="https://raw.githubusercontent.com/krisnaaroraa-cpu/portfolio/main/assets/media/kadak-bottle.jpg" width="260"> | **Kadak bottle** — product hero for an invented cold-brew brand. Glass and liquid with real wall thickness, a printed label built as a curved mesh, wet asphalt, one warm back light and a cool edge. |
+
+More, with the video pieces playing, on the [portfolio site](https://raaghav-arora.surge.sh).
+
+## Repositories here
+
+- **[portfolio](https://github.com/krisnaaroraa-cpu/portfolio)** — the site: static HTML, CSS and JS, no build step, no framework.
+- **[showreel](https://github.com/krisnaaroraa-cpu/showreel)** — the current showreel cut.
+
+## How I work
+
+I am early in my career and I say that plainly. Most of the work here is practice: edits I made to learn, and 3D studies I built to see if I could. It is labelled as practice, and the pieces made for real briefs are labelled as samples. No invented clients, no invented years, no results I do not have.
+
+Production on my pieces is AI-assisted: I set the brief, direct the cut and decide what ships. Where a piece uses free-licence footage, the README of that piece says so.
