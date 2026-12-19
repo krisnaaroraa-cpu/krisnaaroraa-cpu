@@ -2,7 +2,7 @@
 
 **Video editor and 3D artist, Kanpur, India.** Short-form edits, motion graphics, and 3D built in Blender.
 
-[Portfolio](https://raaghav-arora.surge.sh) · [LinkedIn](https://www.linkedin.com/in/raaghav-arora) · [krisnaaroraa@gmail.com](mailto:krisnaaroraa@gmail.com)
+[Portfolio](https://krisnaaroraa-cpu.github.io/) · [LinkedIn](https://www.linkedin.com/in/raaghav-arora) · [krisnaaroraa@gmail.com](mailto:krisnaaroraa@gmail.com)
 
 ---
 
@@ -20,7 +20,7 @@
 | <img src="https://raw.githubusercontent.com/krisnaaroraa-cpu/portfolio/main/assets/media/signal-loss-poster.jpg" width="260"> | **Signal Loss** — a sonar study. Range rings and a sweep, with the readouts a machine would show while it loses a lock. Words land on the beat until the end card. |
 | <img src="https://raw.githubusercontent.com/krisnaaroraa-cpu/portfolio/main/assets/media/kadak-bottle.jpg" width="260"> | **Kadak bottle** — product hero for an invented cold-brew brand. Glass and liquid with real wall thickness, a printed label built as a curved mesh, wet asphalt, one warm back light and a cool edge. |
 
-More, with the video pieces playing, on the [portfolio site](https://raaghav-arora.surge.sh).
+More, with the video pieces playing, on the [portfolio site](https://krisnaaroraa-cpu.github.io/).
 
 ## Repositories here
 
