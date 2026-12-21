@@ -27,6 +27,7 @@ More, with the video pieces playing, on the [portfolio site](https://krisnaarora
 - **[portfolio](https://github.com/krisnaaroraa-cpu/portfolio)** — the site: static HTML, CSS and JS, no build step, no framework.
 - **[showreel](https://github.com/krisnaaroraa-cpu/showreel)** — the current showreel cut.
 - **[subflash](https://github.com/krisnaaroraa-cpu/subflash)** — a command-line tool that burns word-by-word captions onto any video from a plain `.srt`, ffmpeg only. Python, MIT, no account and no upload.
+- **[cutroom](https://github.com/krisnaaroraa-cpu/cutroom)** — turns a video into a single review page a client can open offline, notes stamped to the exact frame and exported as CSV. Python, MIT, no account and no upload.
 
 ## How I work
 
