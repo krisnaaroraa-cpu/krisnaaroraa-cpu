@@ -28,6 +28,8 @@ More, with the video pieces playing, on the [portfolio site](https://krisnaarora
 - **[showreel](https://github.com/krisnaaroraa-cpu/showreel)** — the current showreel cut.
 - **[subflash](https://github.com/krisnaaroraa-cpu/subflash)** — a command-line tool that burns word-by-word captions onto any video from a plain `.srt`, ffmpeg only. Python, MIT, no account and no upload.
 - **[cutroom](https://github.com/krisnaaroraa-cpu/cutroom)** — turns a video into a single review page a client can open offline, notes stamped to the exact frame and exported as CSV. Python, MIT, no account and no upload.
+- **[agentic-web-scout](https://github.com/krisnaaroraa-cpu/agentic-web-scout)** — Competition Scout: an agent network that runs in the browser, finds open hackathons, checks what each one actually pays and plans the deadline to a calendar. JavaScript, MIT, no key needed for the default planner. Built for the Cognizant Open Agentic Web Challenge.
+- **[competition-scout](https://github.com/krisnaaroraa-cpu/competition-scout)** — the same job as a Python agent: reads the listing and the prize page, keeps only cash the rules call payable, and writes a brief ordered by closing date.
 
 ## How I work
 
