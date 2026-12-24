@@ -37,4 +37,4 @@ More, with the video pieces playing, on the [portfolio site](https://krisnaarora
 
 I am early in my career and I say that plainly. Most of the work here is practice: edits I made to learn, and 3D studies I built to see if I could. It is labelled as practice, and the pieces made for real briefs are labelled as samples. No invented clients, no invented years, no results I do not have.
 
-Production on my pieces is AI-assisted: I set the brief, direct the cut and decide what ships. Where a piece uses free-licence footage, the README of that piece says so.
+Production on my pieces is AI-assisted: I set the brief, direct the cut and decide what ships. Where a piece uses free-licence footage, the piece says so itself: in its own note on the site, and in the showreel repo's README for the reel.
