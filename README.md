@@ -16,9 +16,9 @@
 
 | | |
 |---|---|
-| <img src="https://raw.githubusercontent.com/krisnaaroraa-cpu/portfolio/main/assets/media/armillary.jpg" width="260"> | **Brass armillary** — product study, rendered in Cycles. The four rings, riveted bands and tick marks come from a Python script inside Blender, so any ring can be re-cut without opening a modelling tool. |
-| <img src="https://raw.githubusercontent.com/krisnaaroraa-cpu/portfolio/main/assets/media/signal-loss-poster.jpg" width="260"> | **Signal Loss** — a sonar study. Range rings and a sweep, with the readouts a machine would show while it loses a lock. Words land on the beat until the end card. |
-| <img src="https://raw.githubusercontent.com/krisnaaroraa-cpu/portfolio/main/assets/media/kadak-bottle.jpg" width="260"> | **Kadak bottle** — product hero for an invented cold-brew brand. Glass and liquid with real wall thickness, a printed label built as a curved mesh, wet asphalt, one warm back light and a cool edge. |
+| <img src="https://krisnaaroraa-cpu.github.io/assets/media/the-room-remembers-poster.png" width="260"> | **The Room Remembers** — a one-take silhouette short in Blender, 0:35. One window, one practical, held exposure: a lamp clicks on an empty chair, a man enters and sits, and the shadows form a second seated shape beside him. Rendered and shipped ungraded. |
+| <img src="https://krisnaaroraa-cpu.github.io/assets/media/spill-thirty-poster.jpg" width="260"> | **SPILL** — a motion study, 0:30 vertical. The word cut into a ridged wall, lit by a band of light that travels across it, until the ridges resolve into my name. Every frame drawn in code, every sound synthesised: no stock, no third-party music. |
+| <img src="https://krisnaaroraa-cpu.github.io/assets/media/cyber-safe-reel-poster.jpg" width="260"> | **Digital Arrest** — a 1:10 vertical piece on the digital-arrest scam, made for the I4C Cyber Suraksha reel competition 2026, which could not be entered. Every frame code-generated, the narration AI, the scam call a re-enactment. Not client work. |
 
 More, with the video pieces playing, on the [portfolio site](https://krisnaaroraa-cpu.github.io/).
 
