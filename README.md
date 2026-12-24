@@ -24,12 +24,14 @@ More, with the video pieces playing, on the [portfolio site](https://krisnaarora
 
 ## Repositories here
 
-- **[portfolio](https://github.com/krisnaaroraa-cpu/portfolio)** — the site: static HTML, CSS and JS, no build step, no framework.
+- **[krisnaaroraa-cpu.github.io](https://github.com/krisnaaroraa-cpu/krisnaaroraa-cpu.github.io)** — the site itself and the repo it is served from: the page, the lab tools, the racing sim and the daily log. Static HTML, CSS and JS, no build step, no framework. This is the one that changes.
+- **[portfolio](https://github.com/krisnaaroraa-cpu/portfolio)** — a copy of the site source, last updated 21 December. The repo above is the live one.
 - **[showreel](https://github.com/krisnaaroraa-cpu/showreel)** — the current showreel cut.
 - **[subflash](https://github.com/krisnaaroraa-cpu/subflash)** — a command-line tool that burns word-by-word captions onto any video from a plain `.srt`, ffmpeg only. Python, MIT, no account and no upload.
 - **[cutroom](https://github.com/krisnaaroraa-cpu/cutroom)** — turns a video into a single review page a client can open offline, notes stamped to the exact frame and exported as CSV. Python, MIT, no account and no upload.
 - **[agentic-web-scout](https://github.com/krisnaaroraa-cpu/agentic-web-scout)** — Competition Scout: an agent network that runs in the browser, finds open hackathons, checks what each one actually pays and plans the deadline to a calendar. JavaScript, MIT, no key needed for the default planner. Built for the Cognizant Open Agentic Web Challenge.
 - **[competition-scout](https://github.com/krisnaaroraa-cpu/competition-scout)** — the same job as a Python agent: reads the listing and the prize page, keeps only cash the rules call payable, and writes a brief ordered by closing date.
+- **[moviepy](https://github.com/krisnaaroraa-cpu/moviepy)** — a fork of the video library I build on. Pull request [Zulko/moviepy#2630](https://github.com/Zulko/moviepy/pull/2630) is open upstream: it reads rotation from the display matrix side data, so portrait phone footage stops arriving as landscape when `VideoFileClip.rotation` returns 0 on FFmpeg 8.
 
 ## How I work
 
