@@ -16,7 +16,7 @@
 
 | | |
 |---|---|
-| <img src="https://krisnaaroraa-cpu.github.io/assets/media/the-room-remembers-poster.png" width="260"> | **The Room Remembers** — a one-take silhouette short in Blender, 0:35. One window, one practical, held exposure: a lamp clicks on an empty chair, a man enters and sits, and the shadows form a second seated shape beside him. Rendered and shipped ungraded. |
+| <img src="https://krisnaaroraa-cpu.github.io/assets/media/cyber-safe-reel-poster.jpg" width="260"> | **Digital Arrest** — a 1:10 vertical film on the digital-arrest scam: the call, the four red flags, the facts and what to do instead. Every frame code-generated, the narration AI, the scam call a re-enactment, the advisory it checks against credited on screen. Made for the I4C Cyber Suraksha reel competition 2026. Not client work. |
 | <img src="https://krisnaaroraa-cpu.github.io/assets/media/orrery-poster.jpg" width="260"> | **ORRERY** — a 3D piece, modelled and lit in Blender/Cycles: a brass orrery whose arms turn a ringed stone planet, a banded gas giant, an ice world and a rock moon around a white-hot sun. The instrument is invented, not a replica of any surviving orrery; no photographs, no stock. |
 | <img src="https://raw.githubusercontent.com/krisnaaroraa-cpu/cutroom/main/assets/screenshot.png" width="260"> | **cutroom** — a tool rather than a video: it turns a clip into a frame-accurate review page a client can open offline, notes stamped to the exact frame and exported as CSV. One HTML file, no account, no upload. Python, MIT; [running here](https://krisnaaroraa-cpu.github.io/cutroom/). |
 
